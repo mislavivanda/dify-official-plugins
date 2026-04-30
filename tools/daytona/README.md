@@ -46,6 +46,10 @@ Use **Destroy Sandbox** to permanently delete a sandbox you provisioned with **C
 | `get_preview_url` | `sandbox_id`, `port` (3000–9999) (both required) | `url`, `token`, `port`, `sandbox_id`. URL persists while the sandbox runs. For private sandboxes, callers must send the token via the `x-daytona-preview-token` header. |
 | `destroy_sandbox` | `sandbox_id` (required) | `success`, `sandbox_id` |
 
+### Support
+
+For questions, issues, or feedback about this plugin, contact [support@daytona.io](mailto:support@daytona.io).
+
 ### Links
 
 - [Daytona Documentation](https://www.daytona.io/docs)

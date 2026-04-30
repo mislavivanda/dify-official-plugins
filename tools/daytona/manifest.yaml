@@ -4,12 +4,12 @@ author: daytonaio
 name: daytona
 label:
   en_US: Daytona
-  ja_JP: Daytona
   zh_Hans: Daytona
   pt_BR: Daytona
 description:
   en_US: Tool for running code securely in Daytona sandboxes.
   zh_Hans: Tool for running code securely in Daytona sandboxes.
+  pt_BR: Tool for running code securely in Daytona sandboxes.
 icon: icon.png
 resource:
   memory: 268435456

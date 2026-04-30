@@ -15,12 +15,15 @@ credentials_for_provider:
     description:
       en_US: API Key for Daytona
       zh_Hans: Daytona API Key
+      pt_BR: API Key for Daytona
     help:
       en_US: Get your API key from the Daytona Dashboard at app.daytona.io/dashboard/keys
       zh_Hans: Get your API key from the Daytona Dashboard at app.daytona.io/dashboard/keys
+      pt_BR: Get your API key from the Daytona Dashboard at app.daytona.io/dashboard/keys
     label:
       en_US: API Key
       zh_Hans: API Key
+      pt_BR: API Key
     required: true
     type: secret-input
     url: https://app.daytona.io/dashboard/keys
@@ -28,12 +31,15 @@ credentials_for_provider:
     description:
       en_US: Daytona API URL (optional, defaults to https://app.daytona.io/api)
       zh_Hans: Daytona API URL (optional, defaults to https://app.daytona.io/api)
+      pt_BR: Daytona API URL (optional, defaults to https://app.daytona.io/api)
     help:
       en_US: Leave empty to use the default Daytona API endpoint, or set a custom URL to point at a different endpoint.
       zh_Hans: Leave empty to use the default Daytona API endpoint, or set a custom URL to point at a different endpoint.
+      pt_BR: Leave empty to use the default Daytona API endpoint, or set a custom URL to point at a different endpoint.
     label:
       en_US: API URL
       zh_Hans: API URL
+      pt_BR: API URL
     required: false
     type: text-input
 tools:
