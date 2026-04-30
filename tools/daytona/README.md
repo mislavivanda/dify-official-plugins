@@ -7,7 +7,7 @@ Dify plugin for [Daytona](https://www.daytona.io/), secure sandbox infrastructur
 ### Features
 
 - **Create Sandbox**. Provision an isolated sandbox from a Daytona snapshot or a custom Docker image, with optional resource limits, environment variables, and a chosen language runtime.
-- **Run Code**. Execute Python, TypeScript, or JavaScript in a sandbox.
+- **Run Code**. Execute a Python, TypeScript, or JavaScript snippet in a sandbox. For larger or multi-file scripts, upload them with **Upload File** and run them via **Run Command**.
 - **Run Command**. Run a shell command in a sandbox with separated stdout, stderr, and exit code.
 - **Upload File**. Upload a file from Dify into a sandbox (e.g. a CSV to analyze, a script to run).
 - **Download File**. Download a file from a sandbox back into Dify (e.g. a generated chart, processed data).
@@ -39,7 +39,7 @@ Use **Destroy Sandbox** to permanently delete a sandbox you provisioned with **C
 | Tool | Inputs | Returns |
 |------|--------|---------|
 | `create_sandbox` | `name`, `snapshot`, `image`, `language`, `env_vars` (JSON string), `cpu`, `memory`, `disk`, `auto_stop_interval` (all optional) | `sandbox_id` |
-| `run_code` | `code` (required), `language` (optional: `python`/`typescript`/`javascript`, default `python`), `sandbox_id` (optional, ephemeral if omitted) | `exit_code`, `output` (combined stdout+stderr), `sandbox_id` |
+| `run_code` | `code` (required), `language` (optional: `python`/`typescript`/`javascript`, default `python`, only used when creating an ephemeral sandbox), `sandbox_id` (optional, ephemeral if omitted) | `exit_code`, `output` (combined stdout+stderr), `sandbox_id` |
 | `run_command` | `command` (required), `sandbox_id` (optional, ephemeral if omitted) | `exit_code`, `stdout`, `stderr`, `sandbox_id` |
 | `upload_file` | `sandbox_id`, `file` (Dify file picker), `remote_path` (all required) | `success`, `sandbox_id`, `remote_path`, `size_bytes` |
 | `download_file` | `sandbox_id`, `remote_path` (both required) | File as Dify blob plus `success`, `sandbox_id`, `remote_path`, `size_bytes`, `mime_type`, `filename` |
