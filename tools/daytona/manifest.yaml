@@ -5,10 +5,12 @@ name: daytona
 label:
   en_US: Daytona
   zh_Hans: Daytona
+  ja_JP: Daytona
   pt_BR: Daytona
 description:
   en_US: Tool for running code securely in Daytona sandboxes.
   zh_Hans: Tool for running code securely in Daytona sandboxes.
+  ja_JP: Tool for running code securely in Daytona sandboxes.
   pt_BR: Tool for running code securely in Daytona sandboxes.
 icon: icon.png
 resource:
