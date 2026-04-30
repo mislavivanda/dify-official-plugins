@@ -1,0 +1,58 @@
+identity:
+  name: run_code
+  author: daytonaio
+  label:
+    en_US: Run Code
+    zh_Hans: Run Code
+    pt_BR: Run Code
+description:
+  human:
+    en_US: Run a snippet of code in a Daytona sandbox and return the output.
+    zh_Hans: Run a snippet of code in a Daytona sandbox and return the output.
+    pt_BR: Run a snippet of code in a Daytona sandbox and return the output.
+  llm: Execute code in a Daytona sandbox. Supports Python, TypeScript, and JavaScript. If no sandbox_id is provided, a new ephemeral sandbox is created automatically. Returns the combined output (stdout merged with stderr) and the exit code.
+parameters:
+  - name: code
+    type: string
+    required: true
+    label:
+      en_US: Code
+      zh_Hans: Code
+      pt_BR: Code
+    human_description:
+      en_US: The code to execute in the sandbox.
+      zh_Hans: The code to execute in the sandbox.
+      pt_BR: The code to execute in the sandbox.
+    llm_description: The source code to execute in the Daytona sandbox.
+    form: llm
+  - name: language
+    type: string
+    required: false
+    label:
+      en_US: Language
+      zh_Hans: Language
+      pt_BR: Language
+    human_description:
+      en_US: The language of the code. Options are python, typescript, or javascript. Defaults to python.
+      zh_Hans: The language of the code. Options are python, typescript, or javascript. Defaults to python.
+      pt_BR: The language of the code. Options are python, typescript, or javascript. Defaults to python.
+    llm_description: 'The programming language of the code. Must be one of: "python", "typescript", or "javascript". Defaults to "python".'
+    form: llm
+    default: python
+  - name: sandbox_id
+    type: string
+    required: false
+    label:
+      en_US: Sandbox ID
+      zh_Hans: Sandbox ID
+      pt_BR: Sandbox ID
+    human_description:
+      en_US: The ID of an existing sandbox. If not provided, a new sandbox will be created and destroyed after execution.
+      zh_Hans: The ID of an existing sandbox. If not provided, a new sandbox will be created and destroyed after execution.
+      pt_BR: The ID of an existing sandbox. If not provided, a new sandbox will be created and destroyed after execution.
+    llm_description: The ID of an existing Daytona sandbox. If not provided, a new ephemeral sandbox is created, used, and destroyed automatically.
+    form: llm
+    default: ""
+extra:
+  python:
+    source: tools/run_code.py
